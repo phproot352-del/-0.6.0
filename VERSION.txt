@@ -1,0 +1,12 @@
+Зелёный помощник
+Android version: 0.6.0
+Version code: 13
+Base: 0.5.2 Offline AI
+AI runtime: Google LiteRT-LM 0.18.0
+On-device multimodal model: MiniCPM-V 4.7 1B VL_int8vis
+Model size: approximately 1.70 GB (downloaded once)
+Model license: Apache-2.0
+Network: required only for the one-time model download; inference is designed to run offline
+No account, API key, Firebase, Ollama, Python server, or PC server
+Package: ru.zeleny.pomoshchnik
+Changes: expanded searchable plant catalog; AI runtime self-test; model SHA-256 verification; bounded answer length; clearer runtime and memory errors.

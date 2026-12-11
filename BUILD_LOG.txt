@@ -1,0 +1,7 @@
+Zeleny Pomoshchnik 0.6.0 APK build log
+Project: C:\Users\itserendipity\Downloads\Zeleny_Pomoshchnik_0_6_0_BIG_GARDEN_AI_PROJECT\Zeleny_Pomoshchnik_Android_0_6_0_BIG_GARDEN_AI\
+Started: 27.11.2026 20:52:05,10
+Java: C:\Program Files\Eclipse Adoptium\jdk-17.0.20.101-hotspot\
+Android SDK: C:\Users\itserendipity\AppData\Local\Android\Sdk
+Gradle exit code: 0
+SUCCESS: C:\Users\itserendipity\Downloads\Zeleny_Pomoshchnik_0_6_0_BIG_GARDEN_AI_PROJECT\Zeleny_Pomoshchnik_Android_0_6_0_BIG_GARDEN_AI\Zeleny_Pomoshchnik_0.6.0-debug.apk
